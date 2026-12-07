@@ -138,7 +138,7 @@ document.addEventListener("DOMContentLoaded", () => {
       }
     } catch (error) {
       showMessage("Failed to sign up. Please try again.", "error");
-      console.error("Error signing up:", err);
+      console.error("Error signing up:", error);
     }
   });
 
